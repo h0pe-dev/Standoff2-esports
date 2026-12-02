@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S2 Esports - Standoff 2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101319;color:#e8eaf0;font-family:Arial,sans-serif}
+header{background:#191e27;border-bottom:1px solid #303744;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:900;color:#d9b45b}
+.logo span{color:white}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#c3c9d2;text-decoration:none;font-size:13px;font-weight:bold}
+nav a:hover{color:#e3bd67}
+.hero{padding:65px 6%;background:linear-gradient(110deg,#202a38,#11151d)}
+.hero small{color:#d9b45b;font-weight:bold;letter-spacing:3px}
+.hero h1{font-size:42px;margin:15px 0}
+.hero p{color:#aeb8c6;max-width:550px;line-height:1.6}
+.container{max-width:1150px;margin:auto;padding:30px 5%}
+.section-title{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #343b46;padding-bottom:12px;margin-bottom:18px}
+.section-title h2{font-size:19px;margin:0}
+.section-title span{font-size:12px;color:#d9b45b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.card{background:#191f29;border:1px solid #303947;border-radius:7px;padding:18px;margin-bottom:15px}
+.card h3{margin:0 0 12px}
+.muted{color:#9ba6b5;font-size:13px}
+table{width:100%;border-collapse:collapse;text-align:left}
+th{color:#8995a5;font-size:11px;text-transform:uppercase}
+td,th{padding:14px 9px;border-bottom:1px solid #303744;font-size:13px}
+td:first-child{color:#d9b45b;font-weight:bold}
+.tag{background:#283343;padding:5px 8px;border-radius:4px;color:#d9b45b;font-size:11px}
+.score{font-weight:bold;color:white}
+.news{line-height:1.6}
+footer{text-align:center;padding:30px;color:#77818e;border-top:1px solid #303744;font-size:12px}
+button{background:#d9b45b;border:0;padding:10px 15px;border-radius:4px;font-weight:bold;cursor:pointer}
+section{scroll-margin-top:20px}
+@media(max-width:600px){.hero h1{font-size:31px}header{justify-content:center}nav{justify-content:center;gap:13px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">S2<span>ESPORTS</span></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#matches">MATCHES</a>
+<a href="#teams">TEAMS</a>
+<a href="#players">PLAYERS</a>
+<a href="#ranking">RANKING</a>
+<a href="#news">NEWS</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<small>THE COMPETITIVE SCENE</small>
+<h1>STANDOFF 2 ESPORTS</h1>
+<p>Your destination for competitive Standoff 2. Follow teams, players, tournaments, rankings and match results.</p>
+<span class="tag">COMMUNITY ESPORTS PLATFORM</span>
+</section>
+
+<main class="container">
+
+<section id="matches">
+<div class="section-title"><h2>Latest Matches</h2><span>MATCH CENTER</span></div>
+<div class="grid">
+<div class="card">
+<span class="tag">UPCOMING</span>
+<h3 style="margin-top:15px">Team Alpha vs Team Nova</h3>
+<p class="muted">Example match · Europe</p>
+<p class="score">TBD — TBD</p>
+</div>
+<div class="card">
+<span class="tag">RESULT</span>
+<h3 style="margin-top:15px">Team Omega vs Team Phantom</h3>
+<p class="muted">Example match · Europe</p>
+<p class="score">2 — 1</p>
+</div>
+</div>
+</section>
+
+<section id="ranking" style="margin-top:35px">
+<div class="section-title"><h2>European Team Ranking</h2><span>TOP TEAMS</span></div>
+<div class="card" style="overflow-x:auto">
+<table>
+<thead><tr><th>#</th><th>Team</th><th>Region</th><th>Points</th></tr></thead>
+<tbody>
+<tr><td>01</td><td>Team Alpha</td><td>EU</td><td>1000</td></tr>
+<tr><td>02</td><td>Team Omega</td><td>EU</td><td>850</td></tr>
+<tr><td>03</td><td>Team Nova</td><td>EU</td><td>780</td></tr>
+<tr><td>04</td><td>Team Phantom</td><td>EU</td><td>690</td></tr>
+<tr><td>05</td><td>Team Eclipse</td><td>EU</td><td>620</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">Demo rankings. These are not real competitive standings.</p>
+</section>
+
+<section id="teams" style="margin-top:35px">
+<div class="section-title"><h2>Featured Teams</h2><span>TEAM DIRECTORY</span></div>
+<div class="grid">
+<div class="card"><h3>Team Alpha</h3><span class="tag">EUROPE</span><p class="muted">Competitive team profile</p></div>
+<div class="card"><h3>Team Omega Blade</h3><span class="tag">EUROPE</span><p class="muted">Competitive team profile</p></div>
+<div class="card"><h3>Team Nova </h3><span class="tag">EUROPE</span><p class="muted">Competitive team profile</p></div>
+</div>
+</section>
+
+<section id="players" style="margin-top:35px">
+<div class="section-title"><h2>Player Statistics</h2><span>PLAYER DATABASE</span></div>
+<div class="card" style="overflow-x:auto">
+<table>
+<thead><tr><th>Player</th><th>Team</th><th>K/D</th><th>Matches</th></tr></thead>
+<tbody>
+<tr><td>PlayerOne</td><td>Alpha</td><td>1.85</td><td>42</td></tr>
+<tr><td>PlayerTwo</td><td>Omega</td><td>1.72</td><td>38</td></tr>
+<tr><td>PlayerThree</td><td>Nova</td><td>1.65</td><td>31</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">All player statistics are demonstration data.</p>
+</section>
+
+<section id="news" style="margin-top:35px">
+<div class="section-title"><h2>Latest News</h2><span>ESPORTS NEWS</span></div>
+<div class="card news">
+<h3>Welcome to S2 Esports</h3>
+<p class="muted">A new community platform dedicated to Standoff 2 competitive gaming. More tournament coverage, team profiles and statistics coming soon.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+S2 ESPORTS · COMMUNITY PROJECT<br><br>
+Not affiliated with AXLEBOLT.
+</footer>
+
+</body>
+</html>
