@@ -1,4 +1,245 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S2 Esports - Standoff 2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101319;color:#e8eaf0;font-family:Arial,sans-serif}
+header{background:#191e27;border-bottom:1px solid #303744;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:900;color:#d9b45b}
+.logo span{color:white}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#c3c9d2;text-decoration:none;font-size:13px;font-weight:bold}
+nav a:hover{color:#e3bd67}
+.hero{padding:65px 6%;background:linear-gradient(110deg,#202a38,#11151d)}
+.hero small{color:#d9b45b;font-weight:bold;letter-spacing:3px}
+.hero h1{font-size:42px;margin:15px 0}
+.hero p{color:#aeb8c6;max-width:550px;line-height:1.6}
+.container{max-width:1150px;margin:auto;padding:30px 5%}
+.section-title{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #343b46;padding-bottom:12px;margin-bottom:18px}
+.section-title h2{font-size:19px;margin:0}
+.section-title span{font-size:12px;color:#d9b45b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.card{background:#191f29;border:1px solid #303947;border-radius:7px;padding:18px;margin-bottom:15px}
+.card h3{margin:0 0 12px}
+.muted{color:#9ba6b5;font-size:13px}
+table{width:100%;border-collapse:collapse;text-align:left}
+th{color:#8995a5;font-size:11px;text-transform:uppercase}
+td,th{padding:14px 9px;border-bottom:1px solid #303744;font-size:13px}
+td:first-child{color:#d9b45b;font-weight:bold}
+.tag{background:#283343;padding:5px 8px;border-radius:4px;color:#d9b45b;font-size:11px}
+.score{font-weight:bold;color:white}
+.news{line-height:1.6}
+footer{text-align:center;padding:30px;color:#77818e;border-top:1px solid #303744;font-size:12px}
+button{background:#d9b45b;border:0;padding:10px 15px;border-radius:4px;font-weight:bold;cursor:pointer}
+section{scroll-margin-top:20px}
+@media(max-width:600px){.hero h1{font-size:31px}header{justify-content:center}nav{justify-content:center;gap:13px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">S2<span>ESPORTS</span></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#matches">MATCHES</a>
+<a href="#teams">TEAMS</a>
+<a href="#players">PLAYERS</a>
+<a href="#ranking">RANKING</a>
+<a href="#news">NEWS</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<small>THE COMPETITIVE SCENE</small>
+<h1>STANDOFF 2 ESPORTS</h1>
+<p>Your destination for competitive Standoff 2. Follow teams, players, tournaments, rankings and match results.</p>
+<span class="tag">COMMUNITY ESPORTS PLATFORM</span>
+</section>
+
+<main class="container">
+
+<section id="matches">
+<div class="section-title"><h2>Latest Matches</h2><span>MATCH CENTER</span></div>
+<div class="grid">
+<div class="card">
+<span class="tag">UPCOMING</span>
+<h3 style="margin-top:15px">-</h3>
+<p class="muted"> · Europe</p>
+<p class="score">TBD — TBD</p>
+</div>
+<div class="card">
+<span class="tag">RESULT</span>
+<h3 style="margin-top:15px">-</h3>
+<p class="muted"> · Europe</p>
+<p class="score">0 — 0</p>
+</div>
+</div>
+</section>
+
+<section id="ranking" style="margin-top:35px">
+<div class="section-title"><h2>European Team Ranking</h2><span>TOP TEAMS</span></div>
+<div class="card" style="overflow-x:auto">
+<table>
+<thead><tr><th>#</th><th>Team</th><th>Region</th><th>Points</th></tr></thead>
+<tbody>
+<tr><td>01</td><td>Team Nystorm</td><td>EU</td><td>0</td></tr>
+<tr><td>02</td><td>Team Quality Blade</td><td>RO</td><td>0</td></tr>
+<tr><td>03</td><td>Team Infinity Legacy</td><td>RO</td><td>0</td></tr>
+<tr><td>04</td><td>Team Marashells</td><td>TR</td><td>0</td></tr>
+<tr><td>05</td><td>Team Xely</td><td>GE</td><td>0</td></tr>
+<tr><td>06</td><td>Team Eternal Rage</td><td>EU</td><td>0</td></tr>
+<tr><td>07</td><td>Team xARES</td><td>EU</td><td>0</td></tr>
+<tr><td>08</td><td>Team LowKey</td><td>PL</td><td>0</td></tr>
+<tr><td>09</td><td>Team Night Kings</td><td>PL</td><td>0</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">Demo rankings. These are not real competitive standings.</p>
+</section>
+
+<section id="teams" style="margin-top:35px">
+<div class="section-title"><h2>Featured Teams</h2><span>TEAM DIRECTORY</span></div>
+<div class="grid">
+<div class="card"><h3>Team Nystorm</h3><span class="tag">EUROPE</span><p class="muted">Sdtatal Rox Staf Morli Cenzura</p></div>
+<div class="card"><h3>Team Quality Blade</h3><span class="tag">ROMANIA</span><p class="muted">FrosT ReaperZ H2 Zexy GodG Insideyz Axio Musashi</p></div>
+<div class="card"><h3>Team Infinity Legacy</h3><span class="tag">ROMANIA</span><p class="muted">h0pe ShriF Dev1ce Tarinx Karmizz Zixsty</p></div>
+<div class="card"><h3>Team Marashells</h3><span class="tag">TURKEY</span><p
+class="muted">Rivera Nezy Ancient Frozen Florescent Uzmn</p></div>
+<div class="card"><h3>Team Eternal Rage</h3><span class="tag">EUROPE</span><p
+class="muted">Airway Botchi DestructorG Lich coldzera Fl1k Floxy</p></div>
+<div class="card"><h3>Team XELY</h3><span class="tag">GEORGIA</span><p
+class="muted">Demk Lasvegas beqa666 MAMACA exclu atm Exxtraz</p></div>
+<div class="card"><h3>Team Night Kings</h3><span class="tag">POLAND</span><p
+class="muted">Kxll Vaper Niko Habez Al1en</p></div>
+<div class="card"><h3>Team LowKey</h3><span class="tag">POLAND</span><p
+class="muted">Falem Veinz Berni Wenny YankeZzz V3di Dash PapitO  </p></div>
+<div class="card"><h3>Team xARES</h3><span class="tag">EUROPE</span><p
+class="muted">Akra Ferranti Harmony InferNo RySa Shaurek</p></div>
+
+</div>
+</section>
+
+
+<section class="player-rankings">
+  <h2>Player Rankings</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>PLAYER</th>
+        <th>TEAM</th>
+        <th>K/D</th>
+        <th>MATCHES</th>
+        <th>RATING</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Falem</td>
+        <td>LowKey</td>
+        <td>1.62</td>
+        <td>15</td>
+        <td>1.24</td>
+      </tr>
+
+      <tr>
+        <td>Ordan</td>
+        <td>Nystorm</td>
+        <td>1.33</td>
+        <td>8</td>
+        <td>1.24</td>
+      </tr>
+
+      <tr>
+        <td>Cenzura</td>
+        <td>Nystorm</td>
+        <td>1.46</td>
+        <td>9</td>
+        <td>1.20</td>
+      </tr>
+
+      <tr>
+        <td>Label</td>
+        <td>Nystorm</td>
+        <td>1.43</td>
+        <td>4</td>
+        <td>1.24</td>
+      </tr>
+
+      <tr>
+        <td>Xsun</td>
+        <td>Double Eight</td>
+        <td>1.24</td>
+        <td>6</td>
+        <td>1.19</td>
+      </tr>
+
+      <tr>
+        <td>Musashi</td>
+        <td>Quality Blade</td>
+        <td>1.11</td>
+        <td>5</td>
+        <td>1.17</td>
+      </tr>
+
+      <tr>
+        <td>V3di</td>
+        <td>LowKey</td>
+        <td>1.09</td>
+        <td>5</td>
+        <td>1.10</td>
+      </tr>
+
+      <tr>
+        <td>h0pe</td>
+        <td>Infinity Legacy</td>
+        <td>1.10</td>
+        <td>5</td>
+        <td>1.08</td>
+      </tr>
+
+      <tr>
+        <td>Hellstar</td>
+        <td>Quality Blade</td>
+        <td>1.56</td>
+        <td>5</td>
+        <td>1.07</td>
+      </tr>
+
+      <tr>
+        <td>Koshh</td>
+        <td>Quality Blade</td>
+        <td>1.00</td>
+        <td>6</td>
+        <td>1.04</td>
+      </tr>
+
+      <tr>
+        <td>Henny</td>
+        <td>-</td>
+        <td>0.99</td>
+        <td>6</td>
+        <td>0.98</td>
+      </tr>
+
+      <tr>
+        <td>Nezy</td>
+        <td>Marashells</td>
+        <td>0.99</td>
+        <td>6</td>
+        <td>0.96</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
 <style>
 /* PLAYER PROFILES SECTION */
 
@@ -282,527 +523,6 @@
   </div>
 </section>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>S2 Esports - Standoff 2</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#101319;color:#e8eaf0;font-family:Arial,sans-serif}
-header{background:#191e27;border-bottom:1px solid #303744;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
-.logo{font-size:25px;font-weight:900;color:#d9b45b}
-.logo span{color:white}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:#c3c9d2;text-decoration:none;font-size:13px;font-weight:bold}
-nav a:hover{color:#e3bd67}
-.hero{padding:65px 6%;background:linear-gradient(110deg,#202a38,#11151d)}
-.hero small{color:#d9b45b;font-weight:bold;letter-spacing:3px}
-.hero h1{font-size:42px;margin:15px 0}
-.hero p{color:#aeb8c6;max-width:550px;line-height:1.6}
-.container{max-width:1150px;margin:auto;padding:30px 5%}
-.section-title{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #343b46;padding-bottom:12px;margin-bottom:18px}
-.section-title h2{font-size:19px;margin:0}
-.section-title span{font-size:12px;color:#d9b45b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
-.card{background:#191f29;border:1px solid #303947;border-radius:7px;padding:18px;margin-bottom:15px}
-.card h3{margin:0 0 12px}
-.muted{color:#9ba6b5;font-size:13px}
-table{width:100%;border-collapse:collapse;text-align:left}
-th{color:#8995a5;font-size:11px;text-transform:uppercase}
-td,th{padding:14px 9px;border-bottom:1px solid #303744;font-size:13px}
-td:first-child{color:#d9b45b;font-weight:bold}
-.tag{background:#283343;padding:5px 8px;border-radius:4px;color:#d9b45b;font-size:11px}
-.score{font-weight:bold;color:white}
-.news{line-height:1.6}
-footer{text-align:center;padding:30px;color:#77818e;border-top:1px solid #303744;font-size:12px}
-button{background:#d9b45b;border:0;padding:10px 15px;border-radius:4px;font-weight:bold;cursor:pointer}
-section{scroll-margin-top:20px}
-@media(max-width:600px){.hero h1{font-size:31px}header{justify-content:center}nav{justify-content:center;gap:13px}}
-</style>
-</head>
-<body>
-
-<header>
-<div class="logo">S2<span>ESPORTS</span></div>
-<nav>
-<a href="#home">HOME</a>
-<a href="#matches">MATCHES</a>
-<a href="#teams">TEAMS</a>
-<a href="#players">PLAYERS</a>
-<a href="#ranking">RANKING</a>
-<a href="#news">NEWS</a>
-</nav>
-</header>
-
-<section class="hero" id="home">
-<small>THE COMPETITIVE SCENE</small>
-<h1>STANDOFF 2 ESPORTS</h1>
-<p>Your destination for competitive Standoff 2. Follow teams, players, tournaments, rankings and match results.</p>
-<span class="tag">COMMUNITY ESPORTS PLATFORM</span>
-</section>
-
-<main class="container">
-
-<section id="matches">
-<div class="section-title"><h2>Latest Matches</h2><span>MATCH CENTER</span></div>
-<div class="grid">
-<div class="card">
-<span class="tag">UPCOMING</span>
-<h3 style="margin-top:15px">-</h3>
-<p class="muted"> · Europe</p>
-<p class="score">TBD — TBD</p>
-</div>
-<div class="card">
-<span class="tag">RESULT</span>
-<h3 style="margin-top:15px">-</h3>
-<p class="muted"> · Europe</p>
-<p class="score">0 — 0</p>
-</div>
-</div>
-</section>
-
-<section id="ranking" style="margin-top:35px">
-<div class="section-title"><h2>European Team Ranking</h2><span>TOP TEAMS</span></div>
-<div class="card" style="overflow-x:auto">
-<table>
-<thead><tr><th>#</th><th>Team</th><th>Region</th><th>Points</th></tr></thead>
-<tbody>
-<tr><td>01</td><td>Team Nystorm</td><td>EU</td><td>0</td></tr>
-<tr><td>02</td><td>Team Quality Blade</td><td>RO</td><td>0</td></tr>
-<tr><td>03</td><td>Team Infinity Legacy</td><td>RO</td><td>0</td></tr>
-<tr><td>04</td><td>Team Marashells</td><td>TR</td><td>0</td></tr>
-<tr><td>05</td><td>Team Xely</td><td>GE</td><td>0</td></tr>
-<tr><td>06</td><td>Team Eternal Rage</td><td>EU</td><td>0</td></tr>
-<tr><td>07</td><td>Team xARES</td><td>EU</td><td>0</td></tr>
-<tr><td>08</td><td>Team LowKey</td><td>PL</td><td>0</td></tr>
-<tr><td>09</td><td>Team Night Kings</td><td>PL</td><td>0</td></tr>
-</tbody>
-</table>
-</div>
-<p class="muted">Demo rankings. These are not real competitive standings.</p>
-</section>
-
-<section id="teams" style="margin-top:35px">
-<div class="section-title"><h2>Featured Teams</h2><span>TEAM DIRECTORY</span></div>
-<div class="grid">
-<div class="card"><h3>Team Nystorm</h3><span class="tag">EUROPE</span><p class="muted">Sdtatal Rox Staf Morli Cenzura</p></div>
-<div class="card"><h3>Team Quality Blade</h3><span class="tag">ROMANIA</span><p class="muted">FrosT ReaperZ H2 Zexy GodG Insideyz Axio Musashi</p></div>
-<div class="card"><h3>Team Infinity Legacy</h3><span class="tag">ROMANIA</span><p class="muted">h0pe ShriF Dev1ce Tarinx Karmizz Zixsty</p></div>
-<div class="card"><h3>Team Marashells</h3><span class="tag">TURKEY</span><p
-class="muted">Rivera Nezy Ancient Frozen Florescent Uzmn</p></div>
-<div class="card"><h3>Team Eternal Rage</h3><span class="tag">EUROPE</span><p
-class="muted">Airway Botchi DestructorG Lich coldzera Fl1k Floxy</p></div>
-<div class="card"><h3>Team XELY</h3><span class="tag">GEORGIA</span><p
-class="muted">Demk Lasvegas beqa666 MAMACA exclu atm Exxtraz</p></div>
-<div class="card"><h3>Team Night Kings</h3><span class="tag">POLAND</span><p
-class="muted">Kxll Vaper Niko Habez Al1en</p></div>
-<div class="card"><h3>Team LowKey</h3><span class="tag">POLAND</span><p
-class="muted">Falem Veinz Berni Wenny YankeZzz V3di Dash PapitO  </p></div>
-<div class="card"><h3>Team xARES</h3><span class="tag">EUROPE</span><p
-class="muted">Akra Ferranti Harmony InferNo RySa Shaurek</p></div>
-
-</div>
-</section>
-
-
-<section class="player-rankings">
-  <h2>Player Rankings</h2>
-
-  <table>
-    <thead>
-      <tr>
-        <th>PLAYER</th>
-        <th>TEAM</th>
-        <th>K/D</th>
-        <th>MATCHES</th>
-        <th>RATING</th>
-      </tr>
-    </thead>
-
-    <tbody>
-      <tr>
-        <td>Falem</td>
-        <td>LowKey</td>
-        <td>1.62</td>
-        <td>15</td>
-        <td>1.24</td>
-      </tr>
-
-      <tr>
-        <td>Ordan</td>
-        <td>Nystorm</td>
-        <td>1.33</td>
-        <td>8</td>
-        <td>1.24</td>
-      </tr>
-
-      <tr>
-        <td>Cenzura</td>
-        <td>Nystorm</td>
-        <td>1.46</td>
-        <td>9</td>
-        <td>1.20</td>
-      </tr>
-
-      <tr>
-        <td>Label</td>
-        <td>Nystorm</td>
-        <td>1.43</td>
-        <td>4</td>
-        <td>1.24</td>
-      </tr>
-
-      <tr>
-        <td>Xsun</td>
-        <td>Double Eight</td>
-        <td>1.24</td>
-        <td>6</td>
-        <td>1.19</td>
-      </tr>
-
-      <tr>
-        <td>Musashi</td>
-        <td>Quality Blade</td>
-        <td>1.11</td>
-        <td>5</td>
-        <td>1.17</td>
-      </tr>
-
-      <tr>
-        <td>V3di</td>
-        <td>LowKey</td>
-        <td>1.09</td>
-        <td>5</td>
-        <td>1.10</td>
-      </tr>
-
-      <tr>
-        <td>h0pe</td>
-        <td>Infinity Legacy</td>
-        <td>1.10</td>
-        <td>5</td>
-        <td>1.08</td>
-      </tr>
-
-      <tr>
-        <td>Hellstar</td>
-        <td>Quality Blade</td>
-        <td>1.56</td>
-        <td>5</td>
-        <td>1.07</td>
-      </tr>
-
-      <tr>
-        <td>Koshh</td>
-        <td>Quality Blade</td>
-        <td>1.00</td>
-        <td>6</td>
-        <td>1.04</td>
-      </tr>
-
-      <tr>
-        <td>Henny</td>
-        <td>-</td>
-        <td>0.99</td>
-        <td>6</td>
-        <td>0.98</td>
-      </tr>
-
-      <tr>
-        <td>Nezy</td>
-        <td>Marashells</td>
-        <td>0.99</td>
-        <td>6</td>
-        <td>0.96</td>
-      </tr>
-    </tbody>
-  </table>
-
-
-<a href="#players">PLAYERS</a>
-
-  
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Player Profile</title>
-
-<style>
-body {
-  background: #050609;
-  color: white;
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 25px;
-}
-
-.profile {
-  max-width: 850px;
-  margin: 40px auto;
-  background: #0c1019;
-  border: 1px solid #252b38;
-  border-radius: 12px;
-  padding: 30px;
-}
-
-h1 {
-  color: #d0ad60;
-  font-size: 38px;
-}
-
-h2 {
-  margin-top: 35px;
-  color: #d0ad60;
-}
-
-.subtitle {
-  color: #999eaa;
-}
-
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-top: 30px;
-}
-
-.stat {
-  background: #171d29;
-  padding: 18px;
-  border-radius: 8px;
-}
-
-.stat strong {
-  display: block;
-  font-size: 24px;
-}
-
-.stat span {
-  color: #999eaa;
-  font-size: 12px;
-}
-
-.achievement {
-  background: #292217;
-  color: #d0ad60;
-  padding: 10px;
-  margin: 7px 0;
-  border-radius: 5px;
-}
-
-.back {
-  color: #d0ad60;
-  text-decoration: none;
-}
-
-@media(max-width:500px) {
-  .stats {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-</style>
-</head>
-
-<body>
-
-<div class="profile">
-
-<a href="index.html#players" class="back">
-← BACK TO PLAYERS
-</a>
-
-<h1 id="name">PLAYER</h1>
-<p class="subtitle" id="team"></p>
-
-<div class="stats">
-  <div class="stat">
-    <strong id="kd"></strong>
-    <span>K/D</span>
-  </div>
-
-  <div class="stat">
-    <strong id="matches"></strong>
-    <span>MATCHES</span>
-  </div>
-
-  <div class="stat">
-    <strong id="rating"></strong>
-    <span>RATING</span>
-  </div>
-</div>
-
-<h2>CAREER ACHIEVEMENTS</h2>
-<div id="achievements"></div>
-
-<h2>TOURNAMENT HISTORY</h2>
-<div id="tournaments">
-  <p class="subtitle">No tournament history added yet.</p>
-</div>
-
-</div>
-
-<script>
-const players = {
-  falem: {
-    name: "Falem",
-    team: "LowKey",
-    kd: "1.62",
-    matches: "15",
-    rating: "1.24",
-    achievements: []
-  },
-
-  ordan: {
-    name: "Ordan",
-    team: "Nystorm",
-    kd: "1.33",
-    matches: "8",
-    rating: "1.24",
-    achievements: []
-  },
-
-  cenzura: {
-    name: "Cenzura",
-    team: "Nystorm",
-    kd: "1.46",
-    matches: "9",
-    rating: "1.20",
-    achievements: []
-  },
-
-  label: {
-    name: "Label",
-    team: "Nystorm",
-    kd: "1.43",
-    matches: "4",
-    rating: "1.24",
-    achievements: []
-  },
-
-  xsun: {
-    name: "Xsun",
-    team: "Double Eight",
-    kd: "1.24",
-    matches: "6",
-    rating: "1.19",
-    achievements: []
-  },
-
-  musashi: {
-    name: "Musashi",
-    team: "Quality Blade",
-    kd: "1.11",
-    matches: "5",
-    rating: "1.17",
-    achievements: []
-  },
-
-  v3di: {
-    name: "V3di",
-    team: "LowKey",
-    kd: "1.09",
-    matches: "5",
-    rating: "1.10",
-    achievements: []
-  },
-
-  "h0pe": {
-    name: "h0pe",
-    team: "Infinity Legacy",
-    kd: "1.10",
-    matches: "5",
-    rating: "1.08",
-    achievements: []
-  },
-
-  hellstar: {
-    name: "Hellstar",
-    team: "Quality Blade",
-    kd: "1.56",
-    matches: "5",
-    rating: "1.07",
-    achievements: []
-  },
-
-  koshh: {
-    name: "Koshh",
-    team: "Quality Blade",
-    kd: "1.00",
-    matches: "6",
-    rating: "1.04",
-    achievements: []
-  },
-
-  henny: {
-    name: "Henny",
-    team: "-",
-    kd: "0.99",
-    matches: "6",
-    rating: "0.98",
-    achievements: []
-  },
-
-  nezy: {
-    name: "Nezy",
-    team: "Marashells",
-    kd: "0.99",
-    matches: "6",
-    rating: "0.96",
-    achievements: []
-  }
-};
-
-const id = new URLSearchParams(
-  window.location.search
-).get("id");
-
-const player = players[id];
-
-if (player) {
-  document.getElementById("name").textContent =
-    player.name;
-
-  document.getElementById("team").textContent =
-    "TEAM: " + player.team;
-
-  document.getElementById("kd").textContent =
-    player.kd;
-
-  document.getElementById("matches").textContent =
-    player.matches;
-
-  document.getElementById("rating").textContent =
-    player.rating;
-
-  const container =
-    document.getElementById("achievements");
-
-  if (player.achievements.length > 0) {
-    player.achievements.forEach(item => {
-      const badge = document.createElement("div");
-      badge.className = "achievement";
-      badge.textContent = item;
-      container.appendChild(badge);
-    });
-  } else {
-    container.textContent =
-      "No achievements added yet.";
-  }
-
-} else {
-  document.querySelector(".profile").innerHTML =
-    '<h1>Player not found</h1>' +
-    '<a class="back" href="index.html#players">Back to players</a>';
-}
-</script>
-
-</body>
-</html>
 
 
 
