@@ -237,140 +237,287 @@ class="muted">Akra Ferranti Harmony InferNo RySa Shaurek</p></div>
     </tbody>
   </table>
 
-  <p class="stats-note">
-    All player statistics are demonstration data.
-  </p>
-</section>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Player Profile</title>
 
-<section class="player-profiles">
-  <h2>PLAYER PROFILES</h2>
-  <p>Official Player Database</p>
+<style>
+body {
+  background: #050609;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 25px;
+}
 
-  <div class="profile-grid">
+.profile {
+  max-width: 850px;
+  margin: 40px auto;
+  background: #0c1019;
+  border: 1px solid #252b38;
+  border-radius: 12px;
+  padding: 30px;
+}
 
-    <div class="profile-card">
-      <h3>Falem</h3>
-      <p>Team: LowKey</p>
-      <p>K/D: 1.62</p>
-      <p>Matches: 15</p>
-      <p>Rating: 1.24</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+h1 {
+  color: #d0ad60;
+  font-size: 38px;
+}
 
-    <div class="profile-card">
-      <h3>Ordan</h3>
-      <p>Team: Nystorm</p>
-      <p>K/D: 1.33</p>
-      <p>Matches: 8</p>
-      <p>Rating: 1.24</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+h2 {
+  margin-top: 35px;
+  color: #d0ad60;
+}
 
-    <div class="profile-card">
-      <h3>Cenzura</h3>
-      <p>Team: Nystorm</p>
-      <p>K/D: 1.46</p>
-      <p>Matches: 9</p>
-      <p>Rating: 1.20</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.subtitle {
+  color: #999eaa;
+}
 
-    <div class="profile-card">
-      <h3>Label</h3>
-      <p>Team: Nystorm</p>
-      <p>K/D: 1.43</p>
-      <p>Matches: 4</p>
-      <p>Rating: 1.24</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 30px;
+}
 
-    <div class="profile-card">
-      <h3>Xsun</h3>
-      <p>Team: Double Eight</p>
-      <p>K/D: 1.24</p>
-      <p>Matches: 6</p>
-      <p>Rating: 1.19</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.stat {
+  background: #171d29;
+  padding: 18px;
+  border-radius: 8px;
+}
 
-    <div class="profile-card">
-      <h3>Musashi</h3>
-      <p>Team: Quality Blade</p>
-      <p>K/D: 1.11</p>
-      <p>Matches: 5</p>
-      <p>Rating: 1.17</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.stat strong {
+  display: block;
+  font-size: 24px;
+}
 
-    <div class="profile-card">
-      <h3>V3di</h3>
-      <p>Team: LowKey</p>
-      <p>K/D: 1.09</p>
-      <p>Matches: 5</p>
-      <p>Rating: 1.10</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.stat span {
+  color: #999eaa;
+  font-size: 12px;
+}
 
-    <div class="profile-card">
-      <h3>h0pe</h3>
-      <p>Team: Infinity Legacy</p>
-      <p>K/D: 1.10</p>
-      <p>Matches: 5</p>
-      <p>Rating: 1.08</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.achievement {
+  background: #292217;
+  color: #d0ad60;
+  padding: 10px;
+  margin: 7px 0;
+  border-radius: 5px;
+}
 
-    <div class="profile-card">
-      <h3>Hellstar</h3>
-      <p>Team: Quality Blade</p>
-      <p>K/D: 1.56</p>
-      <p>Matches: 5</p>
-      <p>Rating: 1.07</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+.back {
+  color: #d0ad60;
+  text-decoration: none;
+}
 
-    <div class="profile-card">
-      <h3>Koshh</h3>
-      <p>Team: Quality Blade</p>
-      <p>K/D: 1.00</p>
-      <p>Matches: 6</p>
-      <p>Rating: 1.04</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+@media(max-width:500px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+</style>
+</head>
 
-    <div class="profile-card">
-      <h3>Henny</h3>
-      <p>Team: -</p>
-      <p>K/D: 0.99</p>
-      <p>Matches: 6</p>
-      <p>Rating: 0.98</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+<body>
 
-    <div class="profile-card">
-      <h3>Nezy</h3>
-      <p>Team: Marashells</p>
-      <p>K/D: 0.99</p>
-      <p>Matches: 6</p>
-      <p>Rating: 0.96</p>
-      <h4>Achievements</h4>
-      <span class="achievement">No achievements yet</span>
-    </div>
+<div class="profile">
 
+<a href="index.html#players" class="back">
+← BACK TO PLAYERS
+</a>
+
+<h1 id="name">PLAYER</h1>
+<p class="subtitle" id="team"></p>
+
+<div class="stats">
+  <div class="stat">
+    <strong id="kd"></strong>
+    <span>K/D</span>
   </div>
-</section>
+
+  <div class="stat">
+    <strong id="matches"></strong>
+    <span>MATCHES</span>
+  </div>
+
+  <div class="stat">
+    <strong id="rating"></strong>
+    <span>RATING</span>
+  </div>
+</div>
+
+<h2>CAREER ACHIEVEMENTS</h2>
+<div id="achievements"></div>
+
+<h2>TOURNAMENT HISTORY</h2>
+<div id="tournaments">
+  <p class="subtitle">No tournament history added yet.</p>
+</div>
+
+</div>
+
+<script>
+const players = {
+  falem: {
+    name: "Falem",
+    team: "LowKey",
+    kd: "1.62",
+    matches: "15",
+    rating: "1.24",
+    achievements: []
+  },
+
+  ordan: {
+    name: "Ordan",
+    team: "Nystorm",
+    kd: "1.33",
+    matches: "8",
+    rating: "1.24",
+    achievements: []
+  },
+
+  cenzura: {
+    name: "Cenzura",
+    team: "Nystorm",
+    kd: "1.46",
+    matches: "9",
+    rating: "1.20",
+    achievements: []
+  },
+
+  label: {
+    name: "Label",
+    team: "Nystorm",
+    kd: "1.43",
+    matches: "4",
+    rating: "1.24",
+    achievements: []
+  },
+
+  xsun: {
+    name: "Xsun",
+    team: "Double Eight",
+    kd: "1.24",
+    matches: "6",
+    rating: "1.19",
+    achievements: []
+  },
+
+  musashi: {
+    name: "Musashi",
+    team: "Quality Blade",
+    kd: "1.11",
+    matches: "5",
+    rating: "1.17",
+    achievements: []
+  },
+
+  v3di: {
+    name: "V3di",
+    team: "LowKey",
+    kd: "1.09",
+    matches: "5",
+    rating: "1.10",
+    achievements: []
+  },
+
+  "h0pe": {
+    name: "h0pe",
+    team: "Infinity Legacy",
+    kd: "1.10",
+    matches: "5",
+    rating: "1.08",
+    achievements: []
+  },
+
+  hellstar: {
+    name: "Hellstar",
+    team: "Quality Blade",
+    kd: "1.56",
+    matches: "5",
+    rating: "1.07",
+    achievements: []
+  },
+
+  koshh: {
+    name: "Koshh",
+    team: "Quality Blade",
+    kd: "1.00",
+    matches: "6",
+    rating: "1.04",
+    achievements: []
+  },
+
+  henny: {
+    name: "Henny",
+    team: "-",
+    kd: "0.99",
+    matches: "6",
+    rating: "0.98",
+    achievements: []
+  },
+
+  nezy: {
+    name: "Nezy",
+    team: "Marashells",
+    kd: "0.99",
+    matches: "6",
+    rating: "0.96",
+    achievements: []
+  }
+};
+
+const id = new URLSearchParams(
+  window.location.search
+).get("id");
+
+const player = players[id];
+
+if (player) {
+  document.getElementById("name").textContent =
+    player.name;
+
+  document.getElementById("team").textContent =
+    "TEAM: " + player.team;
+
+  document.getElementById("kd").textContent =
+    player.kd;
+
+  document.getElementById("matches").textContent =
+    player.matches;
+
+  document.getElementById("rating").textContent =
+    player.rating;
+
+  const container =
+    document.getElementById("achievements");
+
+  if (player.achievements.length > 0) {
+    player.achievements.forEach(item => {
+      const badge = document.createElement("div");
+      badge.className = "achievement";
+      badge.textContent = item;
+      container.appendChild(badge);
+    });
+  } else {
+    container.textContent =
+      "No achievements added yet.";
+  }
+
+} else {
+  document.querySelector(".profile").innerHTML =
+    '<h1>Player not found</h1>' +
+    '<a class="back" href="index.html#players">Back to players</a>';
+}
+</script>
+
+</body>
+</html>
+
 
 
 
