@@ -1,4 +1,287 @@
 
+<style>
+/* PLAYER PROFILES SECTION */
+
+.player-directory {
+  padding: 45px 20px;
+  background: #07090e;
+  color: #fff;
+}
+
+.player-directory .directory-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.player-directory .directory-heading h2 {
+  color: #c5a052;
+  font-size: 30px;
+  letter-spacing: 3px;
+}
+
+.player-directory .directory-heading p {
+  color: #858b99;
+}
+
+.player-directory .directory-grid {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 16px;
+}
+
+.player-directory details {
+  background: #10141d;
+  border: 1px solid #292f3b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.player-directory summary {
+  padding: 22px;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-directory summary::-webkit-details-marker {
+  display: none;
+}
+
+.player-directory summary h3 {
+  color: #c5a052;
+  margin: 0;
+  font-size: 19px;
+}
+
+.player-directory summary span {
+  color: #858b99;
+  font-size: 12px;
+}
+
+.player-directory details[open] {
+  border-color: #b8954d;
+}
+
+.player-directory .profile-content {
+  padding: 0 22px 22px;
+}
+
+.player-directory .profile-team {
+  color: #b8954d;
+  margin-bottom: 20px;
+}
+
+.player-directory .profile-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #292f3b;
+}
+
+.player-directory .profile-stat span {
+  color: #969dab;
+}
+
+.player-directory .profile-stat strong {
+  color: white;
+}
+
+.player-directory .profile-content h4 {
+  color: #c5a052;
+  margin-top: 24px;
+  letter-spacing: 1px;
+}
+
+.player-directory .achievement-empty {
+  color: #858b99;
+  font-size: 13px;
+}
+</style>
+
+<section class="player-directory">
+
+  <div class="directory-heading">
+    <h2>PLAYER PROFILES</h2>
+    <p>Discover competitive players and their careers.</p>
+  </div>
+
+  <div class="directory-grid">
+
+    <details>
+      <summary><h3>Falem</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">LOWKEY</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.62</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>15</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.24</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Ordan</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">NYSTORM</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.33</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>8</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.24</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Cenzura</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">NYSTORM</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.46</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>9</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.20</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Label</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">NYSTORM</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.43</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>4</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.24</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Xsun</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">DOUBLE EIGHT</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.24</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>6</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.19</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Musashi</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">QUALITY BLADE</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.11</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>5</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.17</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>V3di</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">LOWKEY</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.09</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>5</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.10</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>h0pe</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">INFINITY LEGACY</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.10</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>5</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.08</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Hellstar</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">QUALITY BLADE</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.56</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>5</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.07</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Koshh</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">QUALITY BLADE</p>
+        <div class="profile-stat"><span>K/D</span><strong>1.00</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>6</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>1.04</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Henny</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">NO TEAM</p>
+        <div class="profile-stat"><span>K/D</span><strong>0.99</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>6</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>0.98</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><h3>Nezy</h3><span>VIEW PROFILE +</span></summary>
+      <div class="profile-content">
+        <p class="profile-team">MARASHELLS</p>
+        <div class="profile-stat"><span>K/D</span><strong>0.99</strong></div>
+        <div class="profile-stat"><span>Matches</span><strong>6</strong></div>
+        <div class="profile-stat"><span>Rating</span><strong>0.96</strong></div>
+        <h4>ACHIEVEMENTS</h4>
+        <p class="achievement-empty">No achievements yet.</p>
+        <h4>TOURNAMENT HISTORY</h4>
+        <p class="achievement-empty">No tournaments added yet.</p>
+      </div>
+    </details>
+
+  </div>
+</section>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
